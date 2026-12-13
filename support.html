@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff0dd" />
+    <title>客服 Q&amp;A — 茶語</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="support.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="index.html" aria-label="茶語首頁">
+        <span class="brand-mark">茶</span>
+        <span class="brand-name">茶語</span>
+      </a>
+      <nav class="nav" aria-label="主要導覽">
+        <a href="index.html#menu">茶飲菜單</a>
+        <a href="index.html#story">品牌故事</a>
+        <a href="index.html#stores">門市據點</a>
+        <a class="active" href="support.html">客服 Q&amp;A</a>
+      </nav>
+      <a class="bag-button" href="index.html#menu" aria-label="返回茶飲菜單">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16l-1.5 13h-13L4 7Zm4 0V5a4 4 0 0 1 8 0v2"/></svg>
+      </a>
+      <button class="menu-button" type="button" aria-label="開啟選單">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main class="support-main">
+      <section class="support-hero">
+        <p class="eyebrow">CUSTOMER CARE</p>
+        <h1>有任何茶語問題？<br />我們來幫您解答。</h1>
+        <label class="faq-search">
+          <span aria-hidden="true">⌕</span>
+          <input id="faqSearch" type="search" placeholder="搜尋訂單、配送、飲品或門市" aria-label="搜尋常見問題" />
+        </label>
+        <p class="search-result" id="searchResult" aria-live="polite"></p>
+      </section>
+
+      <section class="support-content">
+        <div class="faq-panel">
+          <div class="faq-heading">
+            <p class="eyebrow">POPULAR QUESTIONS</p>
+            <h2>常見問題</h2>
+          </div>
+
+          <div class="faq-list">
+            <article class="faq-item" data-search="訂單 修改 取消 訂購">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>下單後可以修改或取消訂單嗎？</span><span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>訂單送出後，若尚未進入製作流程，可於下單後 10 分鐘內聯絡客服協助處理。已完成製作或已配送的訂單則無法取消。</p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-search="配送 運送 外送 時間 配送範圍">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>現在提供哪些配送方式？</span><span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>目前可於指定門市選擇自取，部分區域也支援外送服務。實際配送範圍與費用會在結帳時顯示。</p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-search="甜度 冰塊 客製化 少糖 去冰 微糖">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>飲品可以調整甜度或冰量嗎？</span><span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>可以。多數茶飲提供無糖、微糖、半糖、少糖及正常甜度；冰量可選擇去冰、少冰或正常冰。</p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-search="過敏 原物料 奶素 紅茶 養樂多 果汁">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>飲品原物料有哪些過敏風險？</span><span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>部分飲品含有乳製品、堅果、椰奶或其他過敏原。下單前請於商品頁確認原料，或直接洽門市同仁確認製作環境。</p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-search="門市 營業時間 地址 據點">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>要如何查詢門市營業時間？</span><span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>請於結帳或門市查詢頁面選擇地區，即可查看各門市地址、營業時間及聯絡方式。</p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-search="退款 退費 付款 發票 錯誤">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>付款失敗或商品缺漏該怎麼處理？</span><span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>請保留訂單編號與付款證明聯絡客服；核對訂單與付款紀錄後，我們會協助補送商品或辦理退款。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <aside class="contact-panel">
+          <div class="contact-card">
+            <span class="status-dot"></span>
+            <p class="eyebrow">ONLINE SERVICE</p>
+            <h2>仍需要協助嗎？</h2>
+            <p>客服服務時間<br />每日 09:00–21:00</p>
+            <button class="chat-button" id="chatButton" type="button">開始線上聊聊 <span>→</span></button>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <section class="chat-window" id="chatWindow" aria-label="線上客服視窗" aria-hidden="true">
+      <div class="chat-header">
+        <div>
+          <strong>茶語客服</strong>
+          <span><i></i> 線上中</span>
+        </div>
+        <button id="closeChat" type="button" aria-label="關閉客服視窗">×</button>
+      </div>
+      <div class="chat-messages" id="chatMessages" aria-live="polite">
+        <div class="message bot">您好！我是茶語客服，可以先告訴我您的問題嗎？</div>
+      </div>
+      <form class="chat-form" id="chatForm">
+        <input id="chatInput" type="text" placeholder="輸入您的問題…" aria-label="客服訊息" autocomplete="off" />
+        <button type="submit" aria-label="送出訊息">→</button>
+      </form>
+    </section>
+
+    <script src="script.js"></script>
+    <script src="support.js"></script>
+  </body>
+</html>
